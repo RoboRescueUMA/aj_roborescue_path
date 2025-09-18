@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>roborescue_path</name>
+  <version>0.1.0</version>
+  <description>Ejemplo de miniproject de escritura ROBORESCUE en ROS2 hecho con GitHub Copilot GPT-5.</description>
+  <maintainer email="example@example.com">RoboRescue</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>geometry_msgs</depend>
+  <depend>turtlesim</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+  </export>
+</package>
